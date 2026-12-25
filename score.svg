@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 845 222" role="img" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">
-<title>616 contributions in the last year, drawn as a drum score</title>
+<title>632 contributions in the last year, drawn as a drum score</title>
 <style>
 .w{opacity:.8;animation:hit 16s linear infinite}
 .p{animation:sweep 16s linear infinite}
@@ -97,7 +97,7 @@
 <circle cx="120.0" cy="102.8" r="1.5" fill="#3a2a1b"/>
 <circle cx="120.0" cy="117.2" r="3.2" fill="#7d4a26"/>
 <circle cx="120.0" cy="131.6" r="3.2" fill="#7d4a26"/>
-<circle cx="120.0" cy="146.0" r="3.2" fill="#7d4a26"/>
+<circle cx="120.0" cy="146.0" r="4.2" fill="#b9702c"/>
 <circle cx="120.0" cy="160.4" r="3.2" fill="#7d4a26"/>
 </g>
 <g class="w" style="animation-delay:-14.15s">
@@ -490,7 +490,7 @@
 <g class="w" style="animation-delay:-0.92s">
 <circle cx="753.6" cy="74.0" r="3.2" fill="#7d4a26"/>
 <circle cx="753.6" cy="88.4" r="3.2" fill="#7d4a26"/>
-<circle cx="753.6" cy="102.8" r="3.2" fill="#7d4a26"/>
+<circle cx="753.6" cy="102.8" r="4.2" fill="#b9702c"/>
 <circle cx="753.6" cy="117.2" r="3.2" fill="#7d4a26"/>
 <circle cx="753.6" cy="131.6" r="4.2" fill="#b9702c"/>
 <circle cx="753.6" cy="146.0" r="1.5" fill="#3a2a1b"/>
@@ -518,11 +518,12 @@
 <circle cx="796.8" cy="74.0" r="1.5" fill="#3a2a1b"/>
 <circle cx="796.8" cy="88.4" r="3.2" fill="#7d4a26"/>
 <circle cx="796.8" cy="102.8" r="3.2" fill="#7d4a26"/>
-<circle cx="796.8" cy="117.2" r="5.1" fill="#e49e40"/>
-<circle cx="796.8" cy="131.6" r="5.1" fill="#e49e40"/>
+<circle cx="796.8" cy="117.2" r="6.0" fill="#fefbba"/>
+<circle cx="796.8" cy="131.6" r="6.0" fill="#fefbba"/>
+<circle cx="796.8" cy="146.0" r="1.5" fill="#3a2a1b"/>
 </g>
 <path class="p" d="M48 66V168.4" stroke="#fefbba" stroke-opacity=".55"/>
-<text x="42" y="198.4" fill="#8a6540">616 notes, last 12 months</text>
+<text x="42" y="198.4" fill="#8a6540">632 notes, last 12 months</text>
 <circle cx="634.8" cy="194.4" r="1.5" fill="#3a2a1b"/>
 <text x="643.8" y="198.4" fill="#8a6540" font-size="10" font-style="italic">rest</text>
 <circle cx="680.8" cy="194.4" r="3.2" fill="#7d4a26"/>
