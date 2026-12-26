@@ -521,6 +521,7 @@
 <circle cx="796.8" cy="117.2" r="6.0" fill="#fefbba"/>
 <circle cx="796.8" cy="131.6" r="6.0" fill="#fefbba"/>
 <circle cx="796.8" cy="146.0" r="1.5" fill="#3a2a1b"/>
+<circle cx="796.8" cy="160.4" r="1.5" fill="#3a2a1b"/>
 </g>
 <path class="p" d="M48 66V168.4" stroke="#fefbba" stroke-opacity=".55"/>
 <text x="42" y="198.4" fill="#8a6540">632 notes, last 12 months</text>
